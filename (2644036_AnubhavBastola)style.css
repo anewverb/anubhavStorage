@@ -1,0 +1,236 @@
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-image: url(321.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+    }
+
+    header {
+      padding: 1.5rem;
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.4);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    #logo {
+      color: white;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    /* Form Styles */
+    #form {
+      margin: 2rem auto;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    #userInp {
+      padding: 0.8rem 1rem;
+      width: 250px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.9);
+      color: #333;
+      transition: 0.3s;
+    }
+
+    #userInp:focus {
+      box-shadow: 0 0 10px #00c6ff;
+    }
+
+    #btn {
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      background: #00c6ff;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #btn:hover {
+      background: #0072ff;
+      transform: scale(1.05);
+    }
+
+
+    /* Current Weather Result */
+
+    #result {
+      align-items: center;
+      text-align: center;
+    }
+
+    #resultContain {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 2rem auto;
+      padding: 2rem;
+      width: 80%;
+      max-width: 600px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    
+
+    #resultContain h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    #resultContain p {
+      font-size: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    #resultContain img {
+      margin-top: 1rem;
+    }
+
+    /* 7-Day Forecast Container */
+    #forecast {
+      margin: 2rem auto;
+      width: 90%;
+      max-width: 1400px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 1rem;
+    }
+
+    #forecast p {
+      margin: 0.3rem 0;
+      font-size: 12px;
+    }
+
+    #forecast img{
+      width: 50px;
+      height: 50px;
+    }
+
+    #day-card1 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      max-width: 400px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center; /* Centers content inside the card */
+    }
+
+    #day-card1:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card2 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card2:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card3 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card3:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card4 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card4:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card5 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card5:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card6 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card6:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card7 {
+      background: rgba(255,255,255,0.3);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    #day-card7:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.7);
+    }
+
+    #day-card h2 {
+      margin: 0.5rem 0;
+      font-size: 1.1rem;
+    }
+
+    #innerDiv {
+      font-weight: bold;
+      text-align: center;
+    }
+
+    #pastDays {
+      text-transform: uppercase;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 1.5rem;
+    }
